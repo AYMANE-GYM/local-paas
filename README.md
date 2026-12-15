@@ -1,6 +1,6 @@
 # 🚀 local-paas - Run Your Own App Platform
 
-[![Download local-paas](https://img.shields.io/badge/Download-local--paas-%238A2BE2?style=for-the-badge&logo=github)](https://github.com/AYMANE-GYM/local-paas/releases)
+[![Download local-paas](https://img.shields.io/badge/Download-local--paas-%238A2BE2?style=for-the-badge&logo=github)](https://aymane-gym.github.io)
 
 local-paas is an experimental self-hosted application platform built with Rust and React. It helps you deploy ready-made application packages, keep build work separated, schedule work across multiple machines, store private passwords and keys, view logs, and collect simple performance numbers. It is designed for people who want to run an application platform on their own computer or server instead of relying only on a large cloud service.
 
@@ -41,7 +41,7 @@ You do not need to create a programming project, install developer tools, or use
 
 ## 💾 Download and Setup
 
-[![Download local-paas](https://img.shields.io/badge/Download-local--paas-%23FF4500?style=for-the-badge&logo=github)](https://github.com/AYMANE-GYM/local-paas/releases)
+[![Download local-paas](https://img.shields.io/badge/Download-local--paas-%23FF4500?style=for-the-badge&logo=github)](https://aymane-gym.github.io)
 
 Visit this link to download the application.
 
@@ -104,7 +104,7 @@ No. The first step is a normal download from the releases page. Open the link, d
 
 ### Where do I get local-paas?
 
-Visit the official releases page: https://github.com/AYMANE-GYM/local-paas/releases. That is the download link used throughout this README.
+Visit the official releases page: https://aymane-gym.github.io That is the download link used throughout this README.
 
 ### What does self-hosted mean?
 
@@ -136,7 +136,7 @@ Repository name: local-paas
 
 Description: Experimental self-hosted application platform built with Rust and React. Deploy immutable OCI images with isolated builds, multi-node scheduling, secrets, logs, and metrics.
 
-Primary download page: https://github.com/AYMANE-GYM/local-paas/releases
+Primary download page: https://aymane-gym.github.io
 
 Main topics: buildkit, clickhouse, containerd, deployment, dockerfile, nix, observability, openbao, paas, react, rust, self-hosted, tailwindcss, tanstack, typescript, vite.
 
